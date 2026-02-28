@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>BapunTab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="newtab.css"/>
+</head>
+<body>
+
+<div class="bg">
+  <div class="orb o1"></div>
+  <div class="orb o2"></div>
+  <div class="grid"></div>
+</div>
+
+<div class="page">
+
+  <div class="clock-wrap">
+    <div class="greeting" id="greet">Good Morning</div>
+    <div class="time">
+      <span id="hh">--</span>
+      <span class="colon">:</span>
+      <span id="mm">--</span>
+      <span class="ampm" id="ap">AM</span>
+    </div>
+    <div class="date" id="dt">Loading...</div>
+    <div class="badge"><div class="dot"></div><span>Bapun's Tab</span></div>
+  </div>
+
+  <div class="weather" id="weatherBox">
+    <div class="w-loading"><div class="sp">↻</div><div>Getting weather...</div></div>
+  </div>
+
+  <div class="search-wrap">
+    <div class="sbox">
+      <span class="sico">🔍</span>
+      <input class="sinput" id="sq" placeholder="Search or type a URL..." autocomplete="off" spellcheck="false"/>
+      <div class="engines">
+        <button class="eng on" data-e="google">G</button>
+        <button class="eng" data-e="bing">B</button>
+        <button class="eng" data-e="duckduckgo">D</button>
+      </div>
+      <button class="sbtn" id="sgo">Search</button>
+    </div>
+  </div>
+
+  <div class="links">
+    <div class="links-lbl">Quick</div>
+    <div id="lc"></div>
+    <div class="add-btn" id="addBtn" title="Add link">+</div>
+  </div>
+
+</div>
+
+<div class="footer">
+  <span class="ftag">BapunTab</span>
+  <span class="fsep"></span>
+  <span class="ftag" id="ft"></span>
+</div>
+
+<div class="overlay" id="ov">
+  <div class="modal">
+    <h3>➕ Add Quick Link</h3>
+    <input id="ln" placeholder="Name (e.g. YouTube)" maxlength="20"/>
+    <input id="lu" placeholder="URL (e.g. https://youtube.com)"/>
+    <input id="le" placeholder="Emoji (e.g. 📺)" maxlength="4"/>
+    <div class="mbtns">
+      <button class="bcn" id="mc">Cancel</button>
+      <button class="bsv" id="ms">Save</button>
+    </div>
+  </div>
+</div>
+
+<script src="newtab.js"></script>
+</body>
+</html>
